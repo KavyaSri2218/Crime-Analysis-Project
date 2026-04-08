@@ -1,6 +1,6 @@
 # Crime-Analysis-Project
 Project Title: Crime Data Analysis using Python
-Project Description:
+
 
 This project focuses on analyzing crime data from Bangladesh to identify patterns, trends, and relationships among different types of criminal activities over time and across regions.
 
